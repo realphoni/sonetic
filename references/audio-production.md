@@ -14,6 +14,8 @@ The user's quality reference is the smooth, complete experience of songs from Su
 
 Make a representative 8–16 second passage in the actual sound palette. Include the hardest production requirement: vocal when needed, exposed acoustic lead when needed, or the full groove for rhythm-led music. Identify a source that is too thin, harsh, artificial, repetitive, or poorly articulated before multiplying it across the arrangement. A composed MIDI sketch can help, but never use it to bypass this check.
 
+Separate the technical source proof from the listening decision. First confirm that the selected patch really renders, notes arrive at the right times, and release behavior survives capture. Then judge whether that sound serves the song. If audio input is unavailable, the technical proof is still useful, but it cannot approve the sound aesthetically. Use [native-instruments.md](native-instruments.md) for installed-plugin workflows.
+
 ## Performance and smoothness
 
 Phrase notes instead of simply triggering them. Choose note length, articulation, velocity, accents, breath, intentional overlap, and silence by instrument and musical role. Keep pitch bends, vibrato, pedal, slides, and legato idiomatic when the engine supports them. Do not add random timing drift to tight programmed music or overlap monophonic bass notes until they collide.

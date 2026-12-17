@@ -8,7 +8,7 @@ The published [0.1 beta](https://github.com/realphoni/sonetic/tree/beta/0.1.0-be
 
 ## Install
 
-Download and extract [the stable beta ZIP](https://github.com/realphoni/sonetic/raw/refs/heads/beta/0.1.0-beta.1/dist/sonetic-0.1.0-beta.1.zip) or [the development ZIP](dist/sonetic-0.2.0-dev.1.zip) into your Codex skills directory. The extracted structure should be `~/.codex/skills/sonetic/SKILL.md` (Windows: `%USERPROFILE%\.codex\skills\sonetic\SKILL.md`). Use your configured `$CODEX_HOME/skills` instead if applicable. Keep a copy of an existing installation before replacing it. Start a new Codex chat to discover the skill.
+Download and extract [the stable beta ZIP](https://github.com/realphoni/sonetic/raw/refs/heads/beta/0.1.0-beta.1/dist/sonetic-0.1.0-beta.1.zip) or [the development ZIP](dist/sonetic-0.2.0-dev.2.zip) into your Codex skills directory. The extracted structure should be `~/.codex/skills/sonetic/SKILL.md` (Windows: `%USERPROFILE%\.codex\skills\sonetic\SKILL.md`). Use your configured `$CODEX_HOME/skills` instead if applicable. Keep a copy of an existing installation before replacing it. Start a new Codex chat to discover the skill.
 
 Alternatively clone this repository as the `sonetic` folder inside that skills directory. The repository root is the skill entrypoint.
 
@@ -27,6 +27,14 @@ python scripts/review.py my-track/out/produced.wav
 ```
 
 The production engine adds shaped voices, sample-region instruments, stereo effects, 24-bit WAV, and aligned stems. Read [the production engine guide](references/production-engine.md) before configuring samples. It is an available production route, not a substitute for a suitable DAW or connected generative engine when those better match the brief. Without an actual listening review, successful exports remain labeled `unreviewed_preview`.
+
+For installed sampled instruments, read [the native-instrument capture guide](references/native-instruments.md). It incorporates the Silk Hour test's source/licensing preflight, patch-reset compatibility finding, editor lifecycle, and level-balancing lessons. Inspect captured integer or float audio before arranging or mixing further:
+
+```sh
+python scripts/probe_source.py recordings/keys.wav recordings/lead.wav --out source-check.json --require-signal
+```
+
+The probe measures signal and export properties; it cannot judge whether a source sounds good. No KORG sounds, trial software, preset states, or raw vendor samples are bundled.
 
 Python 3.10+; no packages required for the basic commands:
 

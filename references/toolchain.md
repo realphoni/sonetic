@@ -8,6 +8,8 @@ Use the user's installed DAW and supplied session when appropriate. Keep a versi
 
 Check session media and plugins. Missing plugins can be bypassed or replaced for a preview when that serves the request, but document changed timbres. Render/freeze from the actual source when possible. Keep user playback settings unchanged unless the task calls for changing them.
 
+An installed VST3 instrument can be a useful local production source even when no generation service is connected. See [native-instruments.md](native-instruments.md) for capability/licensing checks, patch verification, host-state handling, UI coordination, and capture. Do not equate MIDI-driven sampled-instrument performances with the basic oscillator kit; judge the actual sound and performance.
+
 ## Code-based composition
 
 `scripts/produce.py` is the optional local audio-production route, with shaped synth voices, sample regions, room/echo effects, and 24-bit output. See [production-engine.md](production-engine.md). It requires NumPy and SoundFile. Suitable recorded sources can improve a part's character, but sample playback does not automatically make a good arrangement or convincing performance. The output remains unreviewed until listened to.
@@ -19,6 +21,8 @@ Use `music.py init` in a fresh directory, edit `score.json`, then render. Initia
 MIDI preserves notes, velocities, tempo, meter, names, basic track pan/volume, and General MIDI programs. Its synth timbres and gain behavior are approximate and differ on import. Pitched tracks get unique channels excluding percussion channel 10 (index 9); percussion tracks share that channel. Independent drum-track pan/level is not encoded because shared channel controls would collide. More than 15 pitched tracks is rejected rather than silently colliding channels.
 
 ## Listening and finishing
+
+Use the actual final export for review. A representative phrase tests the production source before expansion; it does not replace a full-track review later. No audio-input capability means no claimed listening approval, even when playback can be displayed to the user.
 
 Use audio playback/understanding tools on actual rendered files. If tools cannot hear, report objective checks and let the user judge the audio; do not invent listening notes. A visual waveform is not listening. Do not increase system volume to force playback.
 

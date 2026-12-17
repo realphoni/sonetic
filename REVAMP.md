@@ -9,5 +9,9 @@ Implemented in this revision:
 - Optional local production renderer with shaped synth voices, sample-region instruments, stereo effects, 24-bit exports, and aligned stems.
 - Listening-review records tied to the exact audio file hash; technical checks alone cannot approve a finished song.
 - Connected music-generation guidance that discovers real tools without pretending Sonetic contains a generative model.
+- Native-instrument capture guidance tested against Silk Hour: license/demo preflight, proof of selected patch, backend-specific reset behavior, bounded UI coordination, and portable source records.
+- Integer/float source probing with decoded-audio fingerprint comparison, level and mono diagnostics, and explicit separation from listening approval.
+
+The Silk Hour test captured separate TRITON sampled-instrument performances and a technically valid stereo mix. It revealed a reset/patch-retention issue, demo-mode saving limits, and large raw level differences between instruments. It did not provide a perceptual quality comparison because audio input was unavailable. The new guidance records these as observed compatibility and workflow findings rather than general rules about every plugin.
 
 The local engine is a production starting point, not Suno-equivalent technology. No generative service is configured, no acoustic sample library is bundled, and automated tests do not certify musical quality. Further work needs representative listening tests across electronic, acoustic, and vocal briefs with suitable audio backends.
