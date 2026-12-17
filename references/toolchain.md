@@ -1,5 +1,7 @@
 # Working modes and handoff
 
+For a finished-song request, first choose a source/engine capable of the intended sound. See [audio-production.md](audio-production.md). A connected music engine or a DAW with suitable performances may be a better fit than either local renderer. This choice follows the musical brief, available tools, and existing authorization.
+
 ## Existing DAW or session
 
 Use the user's installed DAW and supplied session when appropriate. Keep a versioned copy before destructive edits. Discover supported connector or scripting interfaces; do not fabricate DAW APIs, menu actions, plugin availability, or native formats. With UI control, follow its guidance and inspect actual application state.
@@ -8,7 +10,9 @@ Check session media and plugins. Missing plugins can be bypassed or replaced for
 
 ## Code-based composition
 
-The Python helper has no third-party dependencies. Use it for deterministic event scheduling, MIDI interchange, basic synthesized WAV previews, aligned stems, and PCM measurements. Its schema has fixed tempo and meter; it does not support audio samples, vocals, tempo maps, effects chains, sustain pedal, expressive controllers, or polished acoustic emulation. Choose a richer installed engine when these matter.
+`scripts/produce.py` is the optional local audio-production route, with shaped synth voices, sample regions, room/echo effects, and 24-bit output. See [production-engine.md](production-engine.md). It requires NumPy and SoundFile. Suitable recorded sources can improve a part's character, but sample playback does not automatically make a good arrangement or convincing performance. The output remains unreviewed until listened to.
+
+The basic `music.py` helper has no third-party dependencies. Use it for deterministic event scheduling, MIDI interchange, basic synthesized WAV sketches, aligned stems, and PCM measurements. Its schema has fixed tempo and meter; this basic renderer does not support audio samples, vocals, tempo maps, effects chains, sustain pedal, expressive controllers, or polished acoustic emulation. Do not select it as the final sound engine for a request whose quality target it cannot meet.
 
 Use `music.py init` in a fresh directory, edit `score.json`, then render. Initialization refuses overwriting an existing score. Events are validated before render and duration is limited to prevent accidental huge renders. Re-rendering intentionally replaces generated output files. Do not use the example as a musical template for every job.
 
