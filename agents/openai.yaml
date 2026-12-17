@@ -1,0 +1,4 @@
+interface:
+  display_name: "Sonetic"
+  short_description: "Compose, produce, mix, and finish original music"
+  default_prompt: "Use $sonetic to produce an original track with a distinct hook, evolving arrangement, and polished mix."

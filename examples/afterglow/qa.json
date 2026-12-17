@@ -1,0 +1,19 @@
+{
+  "duration_seconds": 46.836354166666666,
+  "sample_rate": 48000,
+  "channels": 2,
+  "wav_bits": "PCM_24",
+  "aligned_stems": 9,
+  "maximum_stem_sum_error": 9.5367431640625e-07,
+  "maximum_stem_sum_error_in_pcm24_units": 8.0,
+  "sample_peak_dbfs": -1.3000000932331663,
+  "dc_per_channel": [
+    0.000263278276468132,
+    0.0002627723663152184
+  ],
+  "stereo_correlation": 0.9364688429513687,
+  "mono_rms_change_db": -0.14036699913763012,
+  "final_100ms_peak": 0.0,
+  "mp3_decode": "passed",
+  "listening": "Unavailable: active model does not support audio input"
+}
