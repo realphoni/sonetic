@@ -6,3 +6,5 @@ examples/*/out/
 *.npy
 .DS_Store
 .test-*/
+dist/
+.sample-cache/
