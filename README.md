@@ -8,7 +8,9 @@ The published [0.1 beta](https://github.com/realphoni/sonetic/tree/beta/0.1.0-be
 
 ## Install
 
-Download and extract [the stable beta ZIP](https://github.com/realphoni/sonetic/raw/refs/heads/beta/0.1.0-beta.1/dist/sonetic-0.1.0-beta.1.zip) or [the development ZIP](dist/sonetic-0.2.0-dev.2.zip) into your Codex skills directory. The extracted structure should be `~/.codex/skills/sonetic/SKILL.md` (Windows: `%USERPROFILE%\.codex\skills\sonetic\SKILL.md`). Use your configured `$CODEX_HOME/skills` instead if applicable. Keep a copy of an existing installation before replacing it. Start a new Codex chat to discover the skill.
+Download the [current development source ZIP with bundled samples](https://github.com/realphoni/sonetic/archive/refs/heads/improve/bundled-samples.zip), extract it, rename its top folder to `sonetic`, and place it in your Codex skills directory. The resulting structure should be `~/.codex/skills/sonetic/SKILL.md` (Windows: `%USERPROFILE%\.codex\skills\sonetic\SKILL.md`). Keep the included `assets/` directory. Use your configured `$CODEX_HOME/skills` instead if applicable. Keep a copy of an existing installation before replacing it. Start a new Codex chat to discover the skill.
+
+The original [0.1 beta ZIP](https://github.com/realphoni/sonetic/raw/refs/heads/beta/0.1.0-beta.1/dist/sonetic-0.1.0-beta.1.zip) remains available; it predates the included samples. The development source archive includes the complete usable skill plus repository-only documentation/tests. `python tools/package.py` builds a skill-only ZIP locally, including all samples, without committing another large copy of the audio into `dist/`.
 
 Alternatively clone this repository as the `sonetic` folder inside that skills directory. The repository root is the skill entrypoint.
 
@@ -17,6 +19,15 @@ $sonetic make a short original track with warm keys, a memorable hook, and a dev
 ```
 
 ## Try the kit
+
+**Recorded samples are included.** Version 0.2.0-dev.3 bundles 140 selected recordings (about 74 MiB, lossless FLAC): grand piano, hardware FM keys, archtop guitar, fingered bass, and acoustic drums/percussion. These form 11 ready-mapped presets with velocity layers and alternate hits. No sample search, account, plugin activation, or download is required while making a track.
+
+```sh
+python scripts/sample_library.py list
+python scripts/sample_library.py verify
+```
+
+Set a track's `sample_preset` to `grand-piano`, `fm-keys`, `archtop-guitar`, `finger-bass`, or `studio-kit`, or choose an individual drum preset. See [the bundled sample guide](references/bundled-samples.md) for a complete score example and instrument ranges. Files are pinned to source revisions, checked against upstream Git blobs, and losslessly converted with decoded PCM equality verified. This is technical/provenance validation, not a listening-based quality guarantee.
 
 For local audio production, install the optional dependencies and choose suitable sounds before expanding the arrangement:
 
@@ -76,4 +87,4 @@ Convincing produced audio is the acceptance criterion: suitable sound sources, e
 
 ## License
 
-MIT. The included composition and synthesized demo are original project material; no third-party sample library is bundled.
+Sonetic code and documentation are MIT. Bundled recordings retain the source libraries' CC0-1.0 dedication; see [sample credits](assets/samples/CREDITS.md), original license texts, and the per-file manifest. No proprietary TRITON sounds or preset states are bundled.

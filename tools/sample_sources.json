@@ -1,0 +1,2141 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "repo": "sgossner/VCSL",
+      "revision": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+      "id": "grand-piano-0",
+      "path": "Chordophones/Zithers/Grand Piano, Steinway B/NoSus/JHPiano_NoSus_Close_C3_vl2_rr1.wav",
+      "git_blob": "8ef76a88e25aebe3d1f3dc26099289900b3650d8",
+      "bytes": 5150932,
+      "preset": "grand-piano",
+      "root_pitch": 48,
+      "velocity_range": [
+        1,
+        84
+      ],
+      "round_robin": 1
+    },
+    {
+      "repo": "sgossner/VCSL",
+      "revision": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+      "id": "grand-piano-1",
+      "path": "Chordophones/Zithers/Grand Piano, Steinway B/NoSus/JHPiano_NoSus_Close_C3_vl3_rr1.wav",
+      "git_blob": "07e5ead535a3a348d33e4100228e0109033eff20",
+      "bytes": 6240562,
+      "preset": "grand-piano",
+      "root_pitch": 48,
+      "velocity_range": [
+        85,
+        127
+      ],
+      "round_robin": 1
+    },
+    {
+      "repo": "sgossner/VCSL",
+      "revision": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+      "id": "grand-piano-2",
+      "path": "Chordophones/Zithers/Grand Piano, Steinway B/NoSus/JHPiano_NoSus_Close_E3_vl2_rr1.wav",
+      "git_blob": "a831ea6bb534d95082b5186d064f3dcf34faad03",
+      "bytes": 4417408,
+      "preset": "grand-piano",
+      "root_pitch": 52,
+      "velocity_range": [
+        1,
+        84
+      ],
+      "round_robin": 1
+    },
+    {
+      "repo": "sgossner/VCSL",
+      "revision": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+      "id": "grand-piano-3",
+      "path": "Chordophones/Zithers/Grand Piano, Steinway B/NoSus/JHPiano_NoSus_Close_E3_vl3_rr1.wav",
+      "git_blob": "be766954a602f29fdc30b58b027676e1cffda358",
+      "bytes": 4861138,
+      "preset": "grand-piano",
+      "root_pitch": 52,
+      "velocity_range": [
+        85,
+        127
+      ],
+      "round_robin": 1
+    },
+    {
+      "repo": "sgossner/VCSL",
+      "revision": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+      "id": "grand-piano-4",
+      "path": "Chordophones/Zithers/Grand Piano, Steinway B/NoSus/JHPiano_NoSus_Close_G#3_vl2_rr1.wav",
+      "git_blob": "6fb1ae6c7747b0ff4524bfe61c4105faf6e28715",
+      "bytes": 5066104,
+      "preset": "grand-piano",
+      "root_pitch": 56,
+      "velocity_range": [
+        1,
+        84
+      ],
+      "round_robin": 1
+    },
+    {
+      "repo": "sgossner/VCSL",
+      "revision": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+      "id": "grand-piano-5",
+      "path": "Chordophones/Zithers/Grand Piano, Steinway B/NoSus/JHPiano_NoSus_Close_G#3_vl3_rr1.wav",
+      "git_blob": "bd1f9506ef8ab9778b7c0978d2b63c3733eea7d3",
+      "bytes": 5840656,
+      "preset": "grand-piano",
+      "root_pitch": 56,
+      "velocity_range": [
+        85,
+        127
+      ],
+      "round_robin": 1
+    },
+    {
+      "repo": "sgossner/VCSL",
+      "revision": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+      "id": "grand-piano-6",
+      "path": "Chordophones/Zithers/Grand Piano, Steinway B/NoSus/JHPiano_NoSus_Close_C4_vl2_rr1.wav",
+      "git_blob": "5f80e0d82e670ab294d58ac9373b4156f2b6d611",
+      "bytes": 2260822,
+      "preset": "grand-piano",
+      "root_pitch": 60,
+      "velocity_range": [
+        1,
+        84
+      ],
+      "round_robin": 1
+    },
+    {
+      "repo": "sgossner/VCSL",
+      "revision": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+      "id": "grand-piano-7",
+      "path": "Chordophones/Zithers/Grand Piano, Steinway B/NoSus/JHPiano_NoSus_Close_C4_vl3_rr1.wav",
+      "git_blob": "6042681e62e98fe2c0af4a491151d05ddf584669",
+      "bytes": 4808380,
+      "preset": "grand-piano",
+      "root_pitch": 60,
+      "velocity_range": [
+        85,
+        127
+      ],
+      "round_robin": 1
+    },
+    {
+      "repo": "sgossner/VCSL",
+      "revision": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+      "id": "grand-piano-8",
+      "path": "Chordophones/Zithers/Grand Piano, Steinway B/NoSus/JHPiano_NoSus_Close_E4_vl2_rr1.wav",
+      "git_blob": "7ea42b329ed1c287e50c0d7d6346512b22dc4a33",
+      "bytes": 3023128,
+      "preset": "grand-piano",
+      "root_pitch": 64,
+      "velocity_range": [
+        1,
+        84
+      ],
+      "round_robin": 1
+    },
+    {
+      "repo": "sgossner/VCSL",
+      "revision": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+      "id": "grand-piano-9",
+      "path": "Chordophones/Zithers/Grand Piano, Steinway B/NoSus/JHPiano_NoSus_Close_E4_vl3_rr1.wav",
+      "git_blob": "a19bc018a487c432c55510d7c87aaa8c7c0bb2b5",
+      "bytes": 5207098,
+      "preset": "grand-piano",
+      "root_pitch": 64,
+      "velocity_range": [
+        85,
+        127
+      ],
+      "round_robin": 1
+    },
+    {
+      "repo": "sgossner/VCSL",
+      "revision": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+      "id": "grand-piano-10",
+      "path": "Chordophones/Zithers/Grand Piano, Steinway B/NoSus/JHPiano_NoSus_Close_G#4_vl2_rr1.wav",
+      "git_blob": "23a9b08346353bc378da75c7eaf71ce817f5e366",
+      "bytes": 3542596,
+      "preset": "grand-piano",
+      "root_pitch": 68,
+      "velocity_range": [
+        1,
+        84
+      ],
+      "round_robin": 1
+    },
+    {
+      "repo": "sgossner/VCSL",
+      "revision": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+      "id": "grand-piano-11",
+      "path": "Chordophones/Zithers/Grand Piano, Steinway B/NoSus/JHPiano_NoSus_Close_G#4_vl3_rr1.wav",
+      "git_blob": "313c0d6a12153821c6051fca91d5b4b76d71f6aa",
+      "bytes": 3993814,
+      "preset": "grand-piano",
+      "root_pitch": 68,
+      "velocity_range": [
+        85,
+        127
+      ],
+      "round_robin": 1
+    },
+    {
+      "repo": "sgossner/VCSL",
+      "revision": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+      "id": "grand-piano-12",
+      "path": "Chordophones/Zithers/Grand Piano, Steinway B/NoSus/JHPiano_NoSus_Close_C5_vl2_rr1.wav",
+      "git_blob": "d4e3e6c40762d902e249fe93aa4bd492962fb40c",
+      "bytes": 3389992,
+      "preset": "grand-piano",
+      "root_pitch": 72,
+      "velocity_range": [
+        1,
+        84
+      ],
+      "round_robin": 1
+    },
+    {
+      "repo": "sgossner/VCSL",
+      "revision": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+      "id": "grand-piano-13",
+      "path": "Chordophones/Zithers/Grand Piano, Steinway B/NoSus/JHPiano_NoSus_Close_C5_vl3_rr1.wav",
+      "git_blob": "5ad9b67ecb4890f19ccc5dc8a9f688fd27d36087",
+      "bytes": 3562684,
+      "preset": "grand-piano",
+      "root_pitch": 72,
+      "velocity_range": [
+        85,
+        127
+      ],
+      "round_robin": 1
+    },
+    {
+      "repo": "sgossner/VCSL",
+      "revision": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+      "id": "grand-piano-14",
+      "path": "Chordophones/Zithers/Grand Piano, Steinway B/NoSus/JHPiano_NoSus_Close_E5_vl2_rr1.wav",
+      "git_blob": "e57cf75170c75a7af57bb07b5ef069ee25300f67",
+      "bytes": 3240688,
+      "preset": "grand-piano",
+      "root_pitch": 76,
+      "velocity_range": [
+        1,
+        84
+      ],
+      "round_robin": 1
+    },
+    {
+      "repo": "sgossner/VCSL",
+      "revision": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+      "id": "grand-piano-15",
+      "path": "Chordophones/Zithers/Grand Piano, Steinway B/NoSus/JHPiano_NoSus_Close_E5_vl3_rr1.wav",
+      "git_blob": "a4a9b978a2d17ef97e3b270e24dd47db1a9919ad",
+      "bytes": 3570034,
+      "preset": "grand-piano",
+      "root_pitch": 76,
+      "velocity_range": [
+        85,
+        127
+      ],
+      "round_robin": 1
+    },
+    {
+      "repo": "sgossner/VCSL",
+      "revision": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+      "id": "grand-piano-16",
+      "path": "Chordophones/Zithers/Grand Piano, Steinway B/NoSus/JHPiano_NoSus_Close_G#5_vl2_rr1.wav",
+      "git_blob": "b3ea8bf8edd56bb3923dcfa827d426dcc9f3329e",
+      "bytes": 2476816,
+      "preset": "grand-piano",
+      "root_pitch": 80,
+      "velocity_range": [
+        1,
+        84
+      ],
+      "round_robin": 1
+    },
+    {
+      "repo": "sgossner/VCSL",
+      "revision": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+      "id": "grand-piano-17",
+      "path": "Chordophones/Zithers/Grand Piano, Steinway B/NoSus/JHPiano_NoSus_Close_G#5_vl3_rr1.wav",
+      "git_blob": "214fdf013b112a2215c34b2067c6333f6b2eed95",
+      "bytes": 3393238,
+      "preset": "grand-piano",
+      "root_pitch": 80,
+      "velocity_range": [
+        85,
+        127
+      ],
+      "round_robin": 1
+    },
+    {
+      "repo": "sgossner/VCSL",
+      "revision": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+      "id": "fm-keys-18",
+      "path": "Electrophones/TX81Z/FM Piano/FMPiano_C2_vl1.wav",
+      "git_blob": "949e7e4f11fdaa536be9d12b304c434c5713cc9a",
+      "bytes": 1499146,
+      "preset": "fm-keys",
+      "root_pitch": 36,
+      "velocity_range": [
+        1,
+        84
+      ],
+      "round_robin": 1
+    },
+    {
+      "repo": "sgossner/VCSL",
+      "revision": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+      "id": "fm-keys-19",
+      "path": "Electrophones/TX81Z/FM Piano/FMPiano_C2_vl3.wav",
+      "git_blob": "449f0e557518c369737615ccba492a7b166f74e1",
+      "bytes": 1596223,
+      "preset": "fm-keys",
+      "root_pitch": 36,
+      "velocity_range": [
+        85,
+        127
+      ],
+      "round_robin": 1
+    },
+    {
+      "repo": "sgossner/VCSL",
+      "revision": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+      "id": "fm-keys-20",
+      "path": "Electrophones/TX81Z/FM Piano/FMPiano_E2_vl1.wav",
+      "git_blob": "73d00d583a14d01880cc2dc638a98d26a5e2e2be",
+      "bytes": 1341298,
+      "preset": "fm-keys",
+      "root_pitch": 40,
+      "velocity_range": [
+        1,
+        84
+      ],
+      "round_robin": 1
+    },
+    {
+      "repo": "sgossner/VCSL",
+      "revision": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+      "id": "fm-keys-21",
+      "path": "Electrophones/TX81Z/FM Piano/FMPiano_E2_vl3.wav",
+      "git_blob": "8a161d1b0f0b0ce9c7d18abc4e9f7b779d6d5a16",
+      "bytes": 1550965,
+      "preset": "fm-keys",
+      "root_pitch": 40,
+      "velocity_range": [
+        85,
+        127
+      ],
+      "round_robin": 1
+    },
+    {
+      "repo": "sgossner/VCSL",
+      "revision": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+      "id": "fm-keys-22",
+      "path": "Electrophones/TX81Z/FM Piano/FMPiano_G#2_vl1.wav",
+      "git_blob": "620dfcd2fe08612418495100659a727fbb70ea84",
+      "bytes": 1148443,
+      "preset": "fm-keys",
+      "root_pitch": 44,
+      "velocity_range": [
+        1,
+        84
+      ],
+      "round_robin": 1
+    },
+    {
+      "repo": "sgossner/VCSL",
+      "revision": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+      "id": "fm-keys-23",
+      "path": "Electrophones/TX81Z/FM Piano/FMPiano_G#2_vl3.wav",
+      "git_blob": "d4aa990cd8287e09ee82ca7a634378b7097eb6a5",
+      "bytes": 1323085,
+      "preset": "fm-keys",
+      "root_pitch": 44,
+      "velocity_range": [
+        85,
+        127
+      ],
+      "round_robin": 1
+    },
+    {
+      "repo": "sgossner/VCSL",
+      "revision": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+      "id": "fm-keys-24",
+      "path": "Electrophones/TX81Z/FM Piano/FMPiano_C3_vl1.wav",
+      "git_blob": "f9d91bed8818e1327bed910423b82542ed344c63",
+      "bytes": 1202527,
+      "preset": "fm-keys",
+      "root_pitch": 48,
+      "velocity_range": [
+        1,
+        84
+      ],
+      "round_robin": 1
+    },
+    {
+      "repo": "sgossner/VCSL",
+      "revision": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+      "id": "fm-keys-25",
+      "path": "Electrophones/TX81Z/FM Piano/FMPiano_C3_vl3.wav",
+      "git_blob": "0ba427c9ed2322dde1967b4cc7be643f629c609f",
+      "bytes": 1340008,
+      "preset": "fm-keys",
+      "root_pitch": 48,
+      "velocity_range": [
+        85,
+        127
+      ],
+      "round_robin": 1
+    },
+    {
+      "repo": "sgossner/VCSL",
+      "revision": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+      "id": "fm-keys-26",
+      "path": "Electrophones/TX81Z/FM Piano/FMPiano_E3_vl1.wav",
+      "git_blob": "f99d3e9f6582ba88fb6071e355adf1982fd65e64",
+      "bytes": 1001554,
+      "preset": "fm-keys",
+      "root_pitch": 52,
+      "velocity_range": [
+        1,
+        84
+      ],
+      "round_robin": 1
+    },
+    {
+      "repo": "sgossner/VCSL",
+      "revision": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+      "id": "fm-keys-27",
+      "path": "Electrophones/TX81Z/FM Piano/FMPiano_E3_vl3.wav",
+      "git_blob": "ba1aa49252368240f1a5f851dfb5e4ef56406b75",
+      "bytes": 1132285,
+      "preset": "fm-keys",
+      "root_pitch": 52,
+      "velocity_range": [
+        85,
+        127
+      ],
+      "round_robin": 1
+    },
+    {
+      "repo": "sgossner/VCSL",
+      "revision": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+      "id": "fm-keys-28",
+      "path": "Electrophones/TX81Z/FM Piano/FMPiano_G#3_vl1.wav",
+      "git_blob": "2ccc5c0d40d5eb563ac71fcc9c741292dfaf59f1",
+      "bytes": 822241,
+      "preset": "fm-keys",
+      "root_pitch": 56,
+      "velocity_range": [
+        1,
+        84
+      ],
+      "round_robin": 1
+    },
+    {
+      "repo": "sgossner/VCSL",
+      "revision": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+      "id": "fm-keys-29",
+      "path": "Electrophones/TX81Z/FM Piano/FMPiano_G#3_vl3.wav",
+      "git_blob": "ff27dfa22e01f0d0f7ad4c939bb5a19100e0012c",
+      "bytes": 971362,
+      "preset": "fm-keys",
+      "root_pitch": 56,
+      "velocity_range": [
+        85,
+        127
+      ],
+      "round_robin": 1
+    },
+    {
+      "repo": "sgossner/VCSL",
+      "revision": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+      "id": "fm-keys-30",
+      "path": "Electrophones/TX81Z/FM Piano/FMPiano_C4_vl1.wav",
+      "git_blob": "b3d755f581ee6c5fbb601dd94d8778b8670cd694",
+      "bytes": 864409,
+      "preset": "fm-keys",
+      "root_pitch": 60,
+      "velocity_range": [
+        1,
+        84
+      ],
+      "round_robin": 1
+    },
+    {
+      "repo": "sgossner/VCSL",
+      "revision": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+      "id": "fm-keys-31",
+      "path": "Electrophones/TX81Z/FM Piano/FMPiano_C4_vl3.wav",
+      "git_blob": "b899a97dcea495f77dcddf28395938bb79b3aaed",
+      "bytes": 981337,
+      "preset": "fm-keys",
+      "root_pitch": 60,
+      "velocity_range": [
+        85,
+        127
+      ],
+      "round_robin": 1
+    },
+    {
+      "repo": "sgossner/VCSL",
+      "revision": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+      "id": "fm-keys-32",
+      "path": "Electrophones/TX81Z/FM Piano/FMPiano_E4_vl1.wav",
+      "git_blob": "36e84ff3a898c22833403aff491f4b83d3284517",
+      "bytes": 761719,
+      "preset": "fm-keys",
+      "root_pitch": 64,
+      "velocity_range": [
+        1,
+        84
+      ],
+      "round_robin": 1
+    },
+    {
+      "repo": "sgossner/VCSL",
+      "revision": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+      "id": "fm-keys-33",
+      "path": "Electrophones/TX81Z/FM Piano/FMPiano_E4_vl3.wav",
+      "git_blob": "918a27d526bc8311c50c347f111436c0ea947ff3",
+      "bytes": 860629,
+      "preset": "fm-keys",
+      "root_pitch": 64,
+      "velocity_range": [
+        85,
+        127
+      ],
+      "round_robin": 1
+    },
+    {
+      "repo": "sgossner/VCSL",
+      "revision": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+      "id": "fm-keys-34",
+      "path": "Electrophones/TX81Z/FM Piano/FMPiano_G#4_vl1.wav",
+      "git_blob": "1425b1e6938c3e10e2c56afa1ec681d66331def2",
+      "bytes": 604192,
+      "preset": "fm-keys",
+      "root_pitch": 68,
+      "velocity_range": [
+        1,
+        84
+      ],
+      "round_robin": 1
+    },
+    {
+      "repo": "sgossner/VCSL",
+      "revision": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+      "id": "fm-keys-35",
+      "path": "Electrophones/TX81Z/FM Piano/FMPiano_G#4_vl3.wav",
+      "git_blob": "e2d6c67297f5ff4d42515a124cbc9547a11a8a32",
+      "bytes": 683539,
+      "preset": "fm-keys",
+      "root_pitch": 68,
+      "velocity_range": [
+        85,
+        127
+      ],
+      "round_robin": 1
+    },
+    {
+      "repo": "sgossner/VCSL",
+      "revision": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+      "id": "fm-keys-36",
+      "path": "Electrophones/TX81Z/FM Piano/FMPiano_C5_vl1.wav",
+      "git_blob": "de3a8aaa700d7a368bdad067c529413bff5fe28c",
+      "bytes": 607390,
+      "preset": "fm-keys",
+      "root_pitch": 72,
+      "velocity_range": [
+        1,
+        84
+      ],
+      "round_robin": 1
+    },
+    {
+      "repo": "sgossner/VCSL",
+      "revision": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+      "id": "fm-keys-37",
+      "path": "Electrophones/TX81Z/FM Piano/FMPiano_C5_vl3.wav",
+      "git_blob": "209dea8f2d7d37f660e87593d074723923d2035e",
+      "bytes": 701536,
+      "preset": "fm-keys",
+      "root_pitch": 72,
+      "velocity_range": [
+        85,
+        127
+      ],
+      "round_robin": 1
+    },
+    {
+      "repo": "sfzinstruments/karoryfer.shinyguitar",
+      "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+      "id": "archtop-guitar-38",
+      "path": "Samples/acoustic/a2_vl2_rr1_1.wav",
+      "git_blob": "fb0d92495e73b5cb0ce170e913c7ba975ec1426a",
+      "bytes": 930284,
+      "preset": "archtop-guitar",
+      "root_pitch": 45,
+      "velocity_range": [
+        1,
+        84
+      ],
+      "round_robin": 1
+    },
+    {
+      "repo": "sfzinstruments/karoryfer.shinyguitar",
+      "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+      "id": "archtop-guitar-39",
+      "path": "Samples/acoustic/a2_vl2_rr2_1.wav",
+      "git_blob": "96e906d0f638dc15ac4425ecef30714b4b2a31e7",
+      "bytes": 930284,
+      "preset": "archtop-guitar",
+      "root_pitch": 45,
+      "velocity_range": [
+        1,
+        84
+      ],
+      "round_robin": 2
+    },
+    {
+      "repo": "sfzinstruments/karoryfer.shinyguitar",
+      "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+      "id": "archtop-guitar-40",
+      "path": "Samples/acoustic/a2_vl3_rr1_1.wav",
+      "git_blob": "135355d92d60c7ed49fb7e8755906990e89aadf1",
+      "bytes": 930284,
+      "preset": "archtop-guitar",
+      "root_pitch": 45,
+      "velocity_range": [
+        85,
+        127
+      ],
+      "round_robin": 1
+    },
+    {
+      "repo": "sfzinstruments/karoryfer.shinyguitar",
+      "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+      "id": "archtop-guitar-41",
+      "path": "Samples/acoustic/a2_vl3_rr2_1.wav",
+      "git_blob": "bdb7e6ff89bd8672f93f05fe8b9cb60d78243f53",
+      "bytes": 930284,
+      "preset": "archtop-guitar",
+      "root_pitch": 45,
+      "velocity_range": [
+        85,
+        127
+      ],
+      "round_robin": 2
+    },
+    {
+      "repo": "sfzinstruments/karoryfer.shinyguitar",
+      "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+      "id": "archtop-guitar-42",
+      "path": "Samples/acoustic/c3_vl2_rr1_1.wav",
+      "git_blob": "daa326b602104aa9a2207e04785152d2d923eb86",
+      "bytes": 930284,
+      "preset": "archtop-guitar",
+      "root_pitch": 48,
+      "velocity_range": [
+        1,
+        84
+      ],
+      "round_robin": 1
+    },
+    {
+      "repo": "sfzinstruments/karoryfer.shinyguitar",
+      "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+      "id": "archtop-guitar-43",
+      "path": "Samples/acoustic/c3_vl2_rr2_1.wav",
+      "git_blob": "54cb4fada5bd634b9d8dc7d27ac38fba54729802",
+      "bytes": 930284,
+      "preset": "archtop-guitar",
+      "root_pitch": 48,
+      "velocity_range": [
+        1,
+        84
+      ],
+      "round_robin": 2
+    },
+    {
+      "repo": "sfzinstruments/karoryfer.shinyguitar",
+      "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+      "id": "archtop-guitar-44",
+      "path": "Samples/acoustic/c3_vl3_rr1_1.wav",
+      "git_blob": "bcf502e6ba255c54ef14817a74065ce80262e265",
+      "bytes": 930284,
+      "preset": "archtop-guitar",
+      "root_pitch": 48,
+      "velocity_range": [
+        85,
+        127
+      ],
+      "round_robin": 1
+    },
+    {
+      "repo": "sfzinstruments/karoryfer.shinyguitar",
+      "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+      "id": "archtop-guitar-45",
+      "path": "Samples/acoustic/c3_vl3_rr2_1.wav",
+      "git_blob": "e284806ce66ef600de0225baa74d6796638ccabe",
+      "bytes": 930284,
+      "preset": "archtop-guitar",
+      "root_pitch": 48,
+      "velocity_range": [
+        85,
+        127
+      ],
+      "round_robin": 2
+    },
+    {
+      "repo": "sfzinstruments/karoryfer.shinyguitar",
+      "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+      "id": "archtop-guitar-46",
+      "path": "Samples/acoustic/eb3_vl2_rr1_1.wav",
+      "git_blob": "8d09c3117c04fe78295672eb5ce972158be4751d",
+      "bytes": 930284,
+      "preset": "archtop-guitar",
+      "root_pitch": 51,
+      "velocity_range": [
+        1,
+        84
+      ],
+      "round_robin": 1
+    },
+    {
+      "repo": "sfzinstruments/karoryfer.shinyguitar",
+      "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+      "id": "archtop-guitar-47",
+      "path": "Samples/acoustic/eb3_vl2_rr2_1.wav",
+      "git_blob": "dee7a3024ec40112b1b8aee4f921aa1477927fbf",
+      "bytes": 930284,
+      "preset": "archtop-guitar",
+      "root_pitch": 51,
+      "velocity_range": [
+        1,
+        84
+      ],
+      "round_robin": 2
+    },
+    {
+      "repo": "sfzinstruments/karoryfer.shinyguitar",
+      "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+      "id": "archtop-guitar-48",
+      "path": "Samples/acoustic/eb3_vl3_rr1_1.wav",
+      "git_blob": "91a464b16abbe5a6171f2b82bc3783c27bd66f52",
+      "bytes": 930284,
+      "preset": "archtop-guitar",
+      "root_pitch": 51,
+      "velocity_range": [
+        85,
+        127
+      ],
+      "round_robin": 1
+    },
+    {
+      "repo": "sfzinstruments/karoryfer.shinyguitar",
+      "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+      "id": "archtop-guitar-49",
+      "path": "Samples/acoustic/eb3_vl3_rr2_1.wav",
+      "git_blob": "7f7110abb4c0cfa270d5b5405157b1e276e4e94e",
+      "bytes": 930284,
+      "preset": "archtop-guitar",
+      "root_pitch": 51,
+      "velocity_range": [
+        85,
+        127
+      ],
+      "round_robin": 2
+    },
+    {
+      "repo": "sfzinstruments/karoryfer.shinyguitar",
+      "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+      "id": "archtop-guitar-50",
+      "path": "Samples/acoustic/gb3_vl2_rr1_1.wav",
+      "git_blob": "bf1100f6fd29932b260f993fb402904a8b6b4676",
+      "bytes": 930284,
+      "preset": "archtop-guitar",
+      "root_pitch": 54,
+      "velocity_range": [
+        1,
+        84
+      ],
+      "round_robin": 1
+    },
+    {
+      "repo": "sfzinstruments/karoryfer.shinyguitar",
+      "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+      "id": "archtop-guitar-51",
+      "path": "Samples/acoustic/gb3_vl2_rr2_1.wav",
+      "git_blob": "3578405b881a2291578be54174305d14dabacb8f",
+      "bytes": 930284,
+      "preset": "archtop-guitar",
+      "root_pitch": 54,
+      "velocity_range": [
+        1,
+        84
+      ],
+      "round_robin": 2
+    },
+    {
+      "repo": "sfzinstruments/karoryfer.shinyguitar",
+      "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+      "id": "archtop-guitar-52",
+      "path": "Samples/acoustic/gb3_vl3_rr1_1.wav",
+      "git_blob": "e2983618d4330dd47f5833512f4c616496a0712b",
+      "bytes": 930284,
+      "preset": "archtop-guitar",
+      "root_pitch": 54,
+      "velocity_range": [
+        85,
+        127
+      ],
+      "round_robin": 1
+    },
+    {
+      "repo": "sfzinstruments/karoryfer.shinyguitar",
+      "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+      "id": "archtop-guitar-53",
+      "path": "Samples/acoustic/gb3_vl3_rr2_1.wav",
+      "git_blob": "6f0fe135dcef5d00564a84327bb0f772bee54fc6",
+      "bytes": 930284,
+      "preset": "archtop-guitar",
+      "root_pitch": 54,
+      "velocity_range": [
+        85,
+        127
+      ],
+      "round_robin": 2
+    },
+    {
+      "repo": "sfzinstruments/karoryfer.shinyguitar",
+      "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+      "id": "archtop-guitar-54",
+      "path": "Samples/acoustic/a3_vl2_rr1_1.wav",
+      "git_blob": "ef10c29b49aa674e2d5c5c2eadb2c257c8cc7c63",
+      "bytes": 930284,
+      "preset": "archtop-guitar",
+      "root_pitch": 57,
+      "velocity_range": [
+        1,
+        84
+      ],
+      "round_robin": 1
+    },
+    {
+      "repo": "sfzinstruments/karoryfer.shinyguitar",
+      "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+      "id": "archtop-guitar-55",
+      "path": "Samples/acoustic/a3_vl2_rr2_1.wav",
+      "git_blob": "c5261c5e37d042555032b702424e045071241d10",
+      "bytes": 930284,
+      "preset": "archtop-guitar",
+      "root_pitch": 57,
+      "velocity_range": [
+        1,
+        84
+      ],
+      "round_robin": 2
+    },
+    {
+      "repo": "sfzinstruments/karoryfer.shinyguitar",
+      "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+      "id": "archtop-guitar-56",
+      "path": "Samples/acoustic/a3_vl3_rr1_1.wav",
+      "git_blob": "9864c60f60bb48ad35bb240b345e88fca08c5987",
+      "bytes": 930284,
+      "preset": "archtop-guitar",
+      "root_pitch": 57,
+      "velocity_range": [
+        85,
+        127
+      ],
+      "round_robin": 1
+    },
+    {
+      "repo": "sfzinstruments/karoryfer.shinyguitar",
+      "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+      "id": "archtop-guitar-57",
+      "path": "Samples/acoustic/a3_vl3_rr2_1.wav",
+      "git_blob": "c088cbfc2040215065befd9cdf50671ead2fa7a7",
+      "bytes": 930284,
+      "preset": "archtop-guitar",
+      "root_pitch": 57,
+      "velocity_range": [
+        85,
+        127
+      ],
+      "round_robin": 2
+    },
+    {
+      "repo": "sfzinstruments/karoryfer.shinyguitar",
+      "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+      "id": "archtop-guitar-58",
+      "path": "Samples/acoustic/c4_vl2_rr1_1.wav",
+      "git_blob": "caf6cec14fabced9cae376e6d469cb2d048e6da5",
+      "bytes": 930284,
+      "preset": "archtop-guitar",
+      "root_pitch": 60,
+      "velocity_range": [
+        1,
+        84
+      ],
+      "round_robin": 1
+    },
+    {
+      "repo": "sfzinstruments/karoryfer.shinyguitar",
+      "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+      "id": "archtop-guitar-59",
+      "path": "Samples/acoustic/c4_vl2_rr2_1.wav",
+      "git_blob": "e7070dca5dceb67157ac4521d1ce81f4d420cada",
+      "bytes": 930284,
+      "preset": "archtop-guitar",
+      "root_pitch": 60,
+      "velocity_range": [
+        1,
+        84
+      ],
+      "round_robin": 2
+    },
+    {
+      "repo": "sfzinstruments/karoryfer.shinyguitar",
+      "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+      "id": "archtop-guitar-60",
+      "path": "Samples/acoustic/c4_vl3_rr1_1.wav",
+      "git_blob": "8106581d96a2bfc856719ee558af6ff6c4657cb7",
+      "bytes": 930284,
+      "preset": "archtop-guitar",
+      "root_pitch": 60,
+      "velocity_range": [
+        85,
+        127
+      ],
+      "round_robin": 1
+    },
+    {
+      "repo": "sfzinstruments/karoryfer.shinyguitar",
+      "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+      "id": "archtop-guitar-61",
+      "path": "Samples/acoustic/c4_vl3_rr2_1.wav",
+      "git_blob": "34a5d7e34d29d05758abbfcd0bac5f654a96f9ee",
+      "bytes": 930284,
+      "preset": "archtop-guitar",
+      "root_pitch": 60,
+      "velocity_range": [
+        85,
+        127
+      ],
+      "round_robin": 2
+    },
+    {
+      "repo": "sfzinstruments/karoryfer.shinyguitar",
+      "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+      "id": "archtop-guitar-62",
+      "path": "Samples/acoustic/eb4_vl2_rr1_1.wav",
+      "git_blob": "24524d17af8c0dd046ea43bc3accfc0713c5c777",
+      "bytes": 744236,
+      "preset": "archtop-guitar",
+      "root_pitch": 63,
+      "velocity_range": [
+        1,
+        84
+      ],
+      "round_robin": 1
+    },
+    {
+      "repo": "sfzinstruments/karoryfer.shinyguitar",
+      "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+      "id": "archtop-guitar-63",
+      "path": "Samples/acoustic/eb4_vl2_rr2_1.wav",
+      "git_blob": "4bacce860b73abda4e2961ae75d1979f1ad4b6c0",
+      "bytes": 744236,
+      "preset": "archtop-guitar",
+      "root_pitch": 63,
+      "velocity_range": [
+        1,
+        84
+      ],
+      "round_robin": 2
+    },
+    {
+      "repo": "sfzinstruments/karoryfer.shinyguitar",
+      "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+      "id": "archtop-guitar-64",
+      "path": "Samples/acoustic/eb4_vl3_rr1_1.wav",
+      "git_blob": "fd361d87716f68b4111121797e799fb1cf0d1602",
+      "bytes": 744236,
+      "preset": "archtop-guitar",
+      "root_pitch": 63,
+      "velocity_range": [
+        85,
+        127
+      ],
+      "round_robin": 1
+    },
+    {
+      "repo": "sfzinstruments/karoryfer.shinyguitar",
+      "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+      "id": "archtop-guitar-65",
+      "path": "Samples/acoustic/eb4_vl3_rr2_1.wav",
+      "git_blob": "c8cca3673b1361f0155844a9bfd5150fa41bc363",
+      "bytes": 744236,
+      "preset": "archtop-guitar",
+      "root_pitch": 63,
+      "velocity_range": [
+        85,
+        127
+      ],
+      "round_robin": 2
+    },
+    {
+      "repo": "sfzinstruments/karoryfer.shinyguitar",
+      "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+      "id": "archtop-guitar-66",
+      "path": "Samples/acoustic/gb4_vl2_rr1_1.wav",
+      "git_blob": "33512eddce36158f8aa1f28ecb20264dceaca278",
+      "bytes": 744236,
+      "preset": "archtop-guitar",
+      "root_pitch": 66,
+      "velocity_range": [
+        1,
+        84
+      ],
+      "round_robin": 1
+    },
+    {
+      "repo": "sfzinstruments/karoryfer.shinyguitar",
+      "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+      "id": "archtop-guitar-67",
+      "path": "Samples/acoustic/gb4_vl2_rr2_1.wav",
+      "git_blob": "67644a28c99716bd097d18acb6467de4692cd2bb",
+      "bytes": 744236,
+      "preset": "archtop-guitar",
+      "root_pitch": 66,
+      "velocity_range": [
+        1,
+        84
+      ],
+      "round_robin": 2
+    },
+    {
+      "repo": "sfzinstruments/karoryfer.shinyguitar",
+      "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+      "id": "archtop-guitar-68",
+      "path": "Samples/acoustic/gb4_vl3_rr1_1.wav",
+      "git_blob": "e9d6680ad51ac885f73dcfe4386b95205e641448",
+      "bytes": 744236,
+      "preset": "archtop-guitar",
+      "root_pitch": 66,
+      "velocity_range": [
+        85,
+        127
+      ],
+      "round_robin": 1
+    },
+    {
+      "repo": "sfzinstruments/karoryfer.shinyguitar",
+      "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+      "id": "archtop-guitar-69",
+      "path": "Samples/acoustic/gb4_vl3_rr2_1.wav",
+      "git_blob": "55283883379e29fffb5d4b8a1aa418a3f4476a07",
+      "bytes": 746948,
+      "preset": "archtop-guitar",
+      "root_pitch": 66,
+      "velocity_range": [
+        85,
+        127
+      ],
+      "round_robin": 2
+    },
+    {
+      "repo": "sfzinstruments/karoryfer.shinyguitar",
+      "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+      "id": "archtop-guitar-70",
+      "path": "Samples/acoustic/a4_vl2_rr1_1.wav",
+      "git_blob": "b68c552e8fceda8649800cbceaded46e73aa0056",
+      "bytes": 744236,
+      "preset": "archtop-guitar",
+      "root_pitch": 69,
+      "velocity_range": [
+        1,
+        84
+      ],
+      "round_robin": 1
+    },
+    {
+      "repo": "sfzinstruments/karoryfer.shinyguitar",
+      "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+      "id": "archtop-guitar-71",
+      "path": "Samples/acoustic/a4_vl2_rr2_1.wav",
+      "git_blob": "647d5a9de6d9563b83e53b57c07ffb2a9938eb21",
+      "bytes": 744236,
+      "preset": "archtop-guitar",
+      "root_pitch": 69,
+      "velocity_range": [
+        1,
+        84
+      ],
+      "round_robin": 2
+    },
+    {
+      "repo": "sfzinstruments/karoryfer.shinyguitar",
+      "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+      "id": "archtop-guitar-72",
+      "path": "Samples/acoustic/a4_vl3_rr1_1.wav",
+      "git_blob": "f6ccbda10bfe6ed732180b40c1c2c629a61da603",
+      "bytes": 744236,
+      "preset": "archtop-guitar",
+      "root_pitch": 69,
+      "velocity_range": [
+        85,
+        127
+      ],
+      "round_robin": 1
+    },
+    {
+      "repo": "sfzinstruments/karoryfer.shinyguitar",
+      "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+      "id": "archtop-guitar-73",
+      "path": "Samples/acoustic/a4_vl3_rr2_1.wav",
+      "git_blob": "cf9573f3e2b54c611cd8f9adb2deb040d96b80b2",
+      "bytes": 744236,
+      "preset": "archtop-guitar",
+      "root_pitch": 69,
+      "velocity_range": [
+        85,
+        127
+      ],
+      "round_robin": 2
+    },
+    {
+      "repo": "sfzinstruments/karoryfer.shinyguitar",
+      "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+      "id": "archtop-guitar-74",
+      "path": "Samples/acoustic/c5_vl2_rr1_1.wav",
+      "git_blob": "7b11ba47e3c916cdfb801b5bd405a4e815f1e855",
+      "bytes": 744236,
+      "preset": "archtop-guitar",
+      "root_pitch": 72,
+      "velocity_range": [
+        1,
+        84
+      ],
+      "round_robin": 1
+    },
+    {
+      "repo": "sfzinstruments/karoryfer.shinyguitar",
+      "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+      "id": "archtop-guitar-75",
+      "path": "Samples/acoustic/c5_vl2_rr2_1.wav",
+      "git_blob": "646b45aec0900febbea94866866d05da36eac25a",
+      "bytes": 744236,
+      "preset": "archtop-guitar",
+      "root_pitch": 72,
+      "velocity_range": [
+        1,
+        84
+      ],
+      "round_robin": 2
+    },
+    {
+      "repo": "sfzinstruments/karoryfer.shinyguitar",
+      "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+      "id": "archtop-guitar-76",
+      "path": "Samples/acoustic/c5_vl3_rr1_1.wav",
+      "git_blob": "52c527ba33e791ce25505814cbf01e27b447460f",
+      "bytes": 744236,
+      "preset": "archtop-guitar",
+      "root_pitch": 72,
+      "velocity_range": [
+        85,
+        127
+      ],
+      "round_robin": 1
+    },
+    {
+      "repo": "sfzinstruments/karoryfer.shinyguitar",
+      "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+      "id": "archtop-guitar-77",
+      "path": "Samples/acoustic/c5_vl3_rr2_1.wav",
+      "git_blob": "00510d509db4289cdbaf4555bade6a68d30ccb91",
+      "bytes": 744236,
+      "preset": "archtop-guitar",
+      "root_pitch": 72,
+      "velocity_range": [
+        85,
+        127
+      ],
+      "round_robin": 2
+    },
+    {
+      "repo": "sfzinstruments/karoryfer.shinyguitar",
+      "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+      "id": "archtop-guitar-78",
+      "path": "Samples/acoustic/eb5_vl2_rr1_1.wav",
+      "git_blob": "9ffd5267b2e1f4cd518f8c08079cdc9920817834",
+      "bytes": 620204,
+      "preset": "archtop-guitar",
+      "root_pitch": 75,
+      "velocity_range": [
+        1,
+        84
+      ],
+      "round_robin": 1
+    },
+    {
+      "repo": "sfzinstruments/karoryfer.shinyguitar",
+      "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+      "id": "archtop-guitar-79",
+      "path": "Samples/acoustic/eb5_vl2_rr2_1.wav",
+      "git_blob": "6d6ff25392ce0cc1b53b4baaa0966fb21c25e5fa",
+      "bytes": 620204,
+      "preset": "archtop-guitar",
+      "root_pitch": 75,
+      "velocity_range": [
+        1,
+        84
+      ],
+      "round_robin": 2
+    },
+    {
+      "repo": "sfzinstruments/karoryfer.shinyguitar",
+      "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+      "id": "archtop-guitar-80",
+      "path": "Samples/acoustic/eb5_vl3_rr1_1.wav",
+      "git_blob": "502067fa6dd2053da3fdc7e8ce443eccfbc32089",
+      "bytes": 620204,
+      "preset": "archtop-guitar",
+      "root_pitch": 75,
+      "velocity_range": [
+        85,
+        127
+      ],
+      "round_robin": 1
+    },
+    {
+      "repo": "sfzinstruments/karoryfer.shinyguitar",
+      "revision": "57243cca85277dbcc120ce17c6178032f93c80f3",
+      "id": "archtop-guitar-81",
+      "path": "Samples/acoustic/eb5_vl3_rr2_1.wav",
+      "git_blob": "4455e5ae536b79db1663995269d93366c0453e4d",
+      "bytes": 620204,
+      "preset": "archtop-guitar",
+      "root_pitch": 75,
+      "velocity_range": [
+        85,
+        127
+      ],
+      "round_robin": 2
+    },
+    {
+      "repo": "sfzinstruments/karoryfer.black-and-blue-basses",
+      "revision": "6e7d674cdb41be7a54dbccb15472401ad01099b9",
+      "id": "finger-bass-82",
+      "path": "Samples/darkblack/reg/darkblack_b1_mp_rr1.wav",
+      "git_blob": "6a5cbe73d0767fda339fcb567a3721d55776eea2",
+      "bytes": 661580,
+      "preset": "finger-bass",
+      "root_pitch": 23,
+      "velocity_range": [
+        1,
+        88
+      ],
+      "round_robin": 1
+    },
+    {
+      "repo": "sfzinstruments/karoryfer.black-and-blue-basses",
+      "revision": "6e7d674cdb41be7a54dbccb15472401ad01099b9",
+      "id": "finger-bass-83",
+      "path": "Samples/darkblack/reg/darkblack_b1_mp_rr2.wav",
+      "git_blob": "4e68821c4312833ced9d0c4c93d18ade14abfd91",
+      "bytes": 661580,
+      "preset": "finger-bass",
+      "root_pitch": 23,
+      "velocity_range": [
+        1,
+        88
+      ],
+      "round_robin": 2
+    },
+    {
+      "repo": "sfzinstruments/karoryfer.black-and-blue-basses",
+      "revision": "6e7d674cdb41be7a54dbccb15472401ad01099b9",
+      "id": "finger-bass-84",
+      "path": "Samples/darkblack/reg/darkblack_b1_f_rr1.wav",
+      "git_blob": "b285a1b1e0152f23a25ae1e78c49802f1e17210a",
+      "bytes": 661580,
+      "preset": "finger-bass",
+      "root_pitch": 23,
+      "velocity_range": [
+        89,
+        127
+      ],
+      "round_robin": 1
+    },
+    {
+      "repo": "sfzinstruments/karoryfer.black-and-blue-basses",
+      "revision": "6e7d674cdb41be7a54dbccb15472401ad01099b9",
+      "id": "finger-bass-85",
+      "path": "Samples/darkblack/reg/darkblack_b1_f_rr2.wav",
+      "git_blob": "35d09aba857991065f6ce3a6ce6b5698a3c8cb2b",
+      "bytes": 661580,
+      "preset": "finger-bass",
+      "root_pitch": 23,
+      "velocity_range": [
+        89,
+        127
+      ],
+      "round_robin": 2
+    },
+    {
+      "repo": "sfzinstruments/karoryfer.black-and-blue-basses",
+      "revision": "6e7d674cdb41be7a54dbccb15472401ad01099b9",
+      "id": "finger-bass-86",
+      "path": "Samples/darkblack/reg/darkblack_eb2_mp_rr1.wav",
+      "git_blob": "26e978d302fe0008b625bb0ffba33c1f0a021e76",
+      "bytes": 661580,
+      "preset": "finger-bass",
+      "root_pitch": 27,
+      "velocity_range": [
+        1,
+        88
+      ],
+      "round_robin": 1
+    },
+    {
+      "repo": "sfzinstruments/karoryfer.black-and-blue-basses",
+      "revision": "6e7d674cdb41be7a54dbccb15472401ad01099b9",
+      "id": "finger-bass-87",
+      "path": "Samples/darkblack/reg/darkblack_eb2_mp_rr2.wav",
+      "git_blob": "32317ac5f79dfe31e85f6962dc384ee25235b6c4",
+      "bytes": 661580,
+      "preset": "finger-bass",
+      "root_pitch": 27,
+      "velocity_range": [
+        1,
+        88
+      ],
+      "round_robin": 2
+    },
+    {
+      "repo": "sfzinstruments/karoryfer.black-and-blue-basses",
+      "revision": "6e7d674cdb41be7a54dbccb15472401ad01099b9",
+      "id": "finger-bass-88",
+      "path": "Samples/darkblack/reg/darkblack_eb2_f_rr1.wav",
+      "git_blob": "a6c59226a1e532c028c0c18f5d31d00f08230ee4",
+      "bytes": 661580,
+      "preset": "finger-bass",
+      "root_pitch": 27,
+      "velocity_range": [
+        89,
+        127
+      ],
+      "round_robin": 1
+    },
+    {
+      "repo": "sfzinstruments/karoryfer.black-and-blue-basses",
+      "revision": "6e7d674cdb41be7a54dbccb15472401ad01099b9",
+      "id": "finger-bass-89",
+      "path": "Samples/darkblack/reg/darkblack_eb2_f_rr2.wav",
+      "git_blob": "bea45449fe733aad453e1a51202564b83385abd5",
+      "bytes": 661580,
+      "preset": "finger-bass",
+      "root_pitch": 27,
+      "velocity_range": [
+        89,
+        127
+      ],
+      "round_robin": 2
+    },
+    {
+      "repo": "sfzinstruments/karoryfer.black-and-blue-basses",
+      "revision": "6e7d674cdb41be7a54dbccb15472401ad01099b9",
+      "id": "finger-bass-90",
+      "path": "Samples/darkblack/reg/darkblack_g2_mp_rr1.wav",
+      "git_blob": "4ace8e6fe25e779d3262c12ce88f4972961898f8",
+      "bytes": 661580,
+      "preset": "finger-bass",
+      "root_pitch": 31,
+      "velocity_range": [
+        1,
+        88
+      ],
+      "round_robin": 1
+    },
+    {
+      "repo": "sfzinstruments/karoryfer.black-and-blue-basses",
+      "revision": "6e7d674cdb41be7a54dbccb15472401ad01099b9",
+      "id": "finger-bass-91",
+      "path": "Samples/darkblack/reg/darkblack_g2_mp_rr2.wav",
+      "git_blob": "3bcd90a49f0bf14e24970a3945b8136fb2149463",
+      "bytes": 661580,
+      "preset": "finger-bass",
+      "root_pitch": 31,
+      "velocity_range": [
+        1,
+        88
+      ],
+      "round_robin": 2
+    },
+    {
+      "repo": "sfzinstruments/karoryfer.black-and-blue-basses",
+      "revision": "6e7d674cdb41be7a54dbccb15472401ad01099b9",
+      "id": "finger-bass-92",
+      "path": "Samples/darkblack/reg/darkblack_g2_f_rr1.wav",
+      "git_blob": "5f93871c65646080f81cc4d7b4c2ec05f116cde5",
+      "bytes": 661580,
+      "preset": "finger-bass",
+      "root_pitch": 31,
+      "velocity_range": [
+        89,
+        127
+      ],
+      "round_robin": 1
+    },
+    {
+      "repo": "sfzinstruments/karoryfer.black-and-blue-basses",
+      "revision": "6e7d674cdb41be7a54dbccb15472401ad01099b9",
+      "id": "finger-bass-93",
+      "path": "Samples/darkblack/reg/darkblack_g2_f_rr2.wav",
+      "git_blob": "7de51c568f5d0849f97c62a181f73d00d85e0877",
+      "bytes": 661580,
+      "preset": "finger-bass",
+      "root_pitch": 31,
+      "velocity_range": [
+        89,
+        127
+      ],
+      "round_robin": 2
+    },
+    {
+      "repo": "sfzinstruments/karoryfer.black-and-blue-basses",
+      "revision": "6e7d674cdb41be7a54dbccb15472401ad01099b9",
+      "id": "finger-bass-94",
+      "path": "Samples/darkblack/reg/darkblack_b2_mp_rr1.wav",
+      "git_blob": "805afcca7e06f949276636403c82787cc750843e",
+      "bytes": 661580,
+      "preset": "finger-bass",
+      "root_pitch": 35,
+      "velocity_range": [
+        1,
+        88
+      ],
+      "round_robin": 1
+    },
+    {
+      "repo": "sfzinstruments/karoryfer.black-and-blue-basses",
+      "revision": "6e7d674cdb41be7a54dbccb15472401ad01099b9",
+      "id": "finger-bass-95",
+      "path": "Samples/darkblack/reg/darkblack_b2_mp_rr2.wav",
+      "git_blob": "d70e6f1bc725ca72593d97b44405299ae32560be",
+      "bytes": 661580,
+      "preset": "finger-bass",
+      "root_pitch": 35,
+      "velocity_range": [
+        1,
+        88
+      ],
+      "round_robin": 2
+    },
+    {
+      "repo": "sfzinstruments/karoryfer.black-and-blue-basses",
+      "revision": "6e7d674cdb41be7a54dbccb15472401ad01099b9",
+      "id": "finger-bass-96",
+      "path": "Samples/darkblack/reg/darkblack_b2_f_rr1.wav",
+      "git_blob": "316b2f3382599d3d4e51628f357b367d7700eaa1",
+      "bytes": 661580,
+      "preset": "finger-bass",
+      "root_pitch": 35,
+      "velocity_range": [
+        89,
+        127
+      ],
+      "round_robin": 1
+    },
+    {
+      "repo": "sfzinstruments/karoryfer.black-and-blue-basses",
+      "revision": "6e7d674cdb41be7a54dbccb15472401ad01099b9",
+      "id": "finger-bass-97",
+      "path": "Samples/darkblack/reg/darkblack_b2_f_rr2.wav",
+      "git_blob": "46ff41329669628ee94003f8c17ff526bde7a1c5",
+      "bytes": 661580,
+      "preset": "finger-bass",
+      "root_pitch": 35,
+      "velocity_range": [
+        89,
+        127
+      ],
+      "round_robin": 2
+    },
+    {
+      "repo": "sfzinstruments/karoryfer.black-and-blue-basses",
+      "revision": "6e7d674cdb41be7a54dbccb15472401ad01099b9",
+      "id": "finger-bass-98",
+      "path": "Samples/darkblack/reg/darkblack_eb3_mp_rr1.wav",
+      "git_blob": "afe39859528ffc18ec22acb7ccf16b58fd499f20",
+      "bytes": 661580,
+      "preset": "finger-bass",
+      "root_pitch": 39,
+      "velocity_range": [
+        1,
+        88
+      ],
+      "round_robin": 1
+    },
+    {
+      "repo": "sfzinstruments/karoryfer.black-and-blue-basses",
+      "revision": "6e7d674cdb41be7a54dbccb15472401ad01099b9",
+      "id": "finger-bass-99",
+      "path": "Samples/darkblack/reg/darkblack_eb3_mp_rr2.wav",
+      "git_blob": "734382bddd44dbd935a3026b8cc06d6c94798f63",
+      "bytes": 661580,
+      "preset": "finger-bass",
+      "root_pitch": 39,
+      "velocity_range": [
+        1,
+        88
+      ],
+      "round_robin": 2
+    },
+    {
+      "repo": "sfzinstruments/karoryfer.black-and-blue-basses",
+      "revision": "6e7d674cdb41be7a54dbccb15472401ad01099b9",
+      "id": "finger-bass-100",
+      "path": "Samples/darkblack/reg/darkblack_eb3_f_rr1.wav",
+      "git_blob": "33e4ef443c41a6e5b4e5bb81359e8534a6622a04",
+      "bytes": 661580,
+      "preset": "finger-bass",
+      "root_pitch": 39,
+      "velocity_range": [
+        89,
+        127
+      ],
+      "round_robin": 1
+    },
+    {
+      "repo": "sfzinstruments/karoryfer.black-and-blue-basses",
+      "revision": "6e7d674cdb41be7a54dbccb15472401ad01099b9",
+      "id": "finger-bass-101",
+      "path": "Samples/darkblack/reg/darkblack_eb3_f_rr2.wav",
+      "git_blob": "5a7e4690923fb7b919775420c611af9b31ad92c3",
+      "bytes": 661580,
+      "preset": "finger-bass",
+      "root_pitch": 39,
+      "velocity_range": [
+        89,
+        127
+      ],
+      "round_robin": 2
+    },
+    {
+      "repo": "sfzinstruments/karoryfer.black-and-blue-basses",
+      "revision": "6e7d674cdb41be7a54dbccb15472401ad01099b9",
+      "id": "finger-bass-102",
+      "path": "Samples/darkblack/reg/darkblack_g3_mp_rr1.wav",
+      "git_blob": "4da0db8f442246b299834a2107ef0b26109b7130",
+      "bytes": 661580,
+      "preset": "finger-bass",
+      "root_pitch": 43,
+      "velocity_range": [
+        1,
+        88
+      ],
+      "round_robin": 1
+    },
+    {
+      "repo": "sfzinstruments/karoryfer.black-and-blue-basses",
+      "revision": "6e7d674cdb41be7a54dbccb15472401ad01099b9",
+      "id": "finger-bass-103",
+      "path": "Samples/darkblack/reg/darkblack_g3_mp_rr2.wav",
+      "git_blob": "0b29376330138672f8f1b4d5edfdde3c2f7788e2",
+      "bytes": 661580,
+      "preset": "finger-bass",
+      "root_pitch": 43,
+      "velocity_range": [
+        1,
+        88
+      ],
+      "round_robin": 2
+    },
+    {
+      "repo": "sfzinstruments/karoryfer.black-and-blue-basses",
+      "revision": "6e7d674cdb41be7a54dbccb15472401ad01099b9",
+      "id": "finger-bass-104",
+      "path": "Samples/darkblack/reg/darkblack_g3_f_rr1.wav",
+      "git_blob": "2e64ef61ec7b17a3cef6e02e2c15b57b90bfdfa5",
+      "bytes": 661580,
+      "preset": "finger-bass",
+      "root_pitch": 43,
+      "velocity_range": [
+        89,
+        127
+      ],
+      "round_robin": 1
+    },
+    {
+      "repo": "sfzinstruments/karoryfer.black-and-blue-basses",
+      "revision": "6e7d674cdb41be7a54dbccb15472401ad01099b9",
+      "id": "finger-bass-105",
+      "path": "Samples/darkblack/reg/darkblack_g3_f_rr2.wav",
+      "git_blob": "344c77f9cec931dca075aa2fbcb72dc79e40df2a",
+      "bytes": 661580,
+      "preset": "finger-bass",
+      "root_pitch": 43,
+      "velocity_range": [
+        89,
+        127
+      ],
+      "round_robin": 2
+    },
+    {
+      "repo": "sfzinstruments/karoryfer.black-and-blue-basses",
+      "revision": "6e7d674cdb41be7a54dbccb15472401ad01099b9",
+      "id": "finger-bass-106",
+      "path": "Samples/darkblack/reg/darkblack_b3_mp_rr1.wav",
+      "git_blob": "00de191af41d0f0b29f7fc8854e8ba988431c734",
+      "bytes": 661580,
+      "preset": "finger-bass",
+      "root_pitch": 47,
+      "velocity_range": [
+        1,
+        88
+      ],
+      "round_robin": 1
+    },
+    {
+      "repo": "sfzinstruments/karoryfer.black-and-blue-basses",
+      "revision": "6e7d674cdb41be7a54dbccb15472401ad01099b9",
+      "id": "finger-bass-107",
+      "path": "Samples/darkblack/reg/darkblack_b3_mp_rr2.wav",
+      "git_blob": "a485d3b875ca144ca9b5f745820ac963d5717c04",
+      "bytes": 661580,
+      "preset": "finger-bass",
+      "root_pitch": 47,
+      "velocity_range": [
+        1,
+        88
+      ],
+      "round_robin": 2
+    },
+    {
+      "repo": "sfzinstruments/karoryfer.black-and-blue-basses",
+      "revision": "6e7d674cdb41be7a54dbccb15472401ad01099b9",
+      "id": "finger-bass-108",
+      "path": "Samples/darkblack/reg/darkblack_b3_f_rr1.wav",
+      "git_blob": "da3c9724f362fde58b2ca9382948fa4144a40f7e",
+      "bytes": 661580,
+      "preset": "finger-bass",
+      "root_pitch": 47,
+      "velocity_range": [
+        89,
+        127
+      ],
+      "round_robin": 1
+    },
+    {
+      "repo": "sfzinstruments/karoryfer.black-and-blue-basses",
+      "revision": "6e7d674cdb41be7a54dbccb15472401ad01099b9",
+      "id": "finger-bass-109",
+      "path": "Samples/darkblack/reg/darkblack_b3_f_rr2.wav",
+      "git_blob": "aa40b7042d8b3fc8d552c3516e89aee96fc98942",
+      "bytes": 661580,
+      "preset": "finger-bass",
+      "root_pitch": 47,
+      "velocity_range": [
+        89,
+        127
+      ],
+      "round_robin": 2
+    },
+    {
+      "repo": "sfzinstruments/virtuosity_drums",
+      "revision": "9f04cf9a734527edfbb0a4eee1f674e45bbf71bc",
+      "id": "kick-110",
+      "path": "Samples/kickmic/kick/kickmic_kick_snoff_vl1_rr1.flac",
+      "git_blob": "22c6d48afd34c79fa61722e4424ab1ada5159965",
+      "bytes": 86292,
+      "preset": "kick",
+      "root_pitch": 36,
+      "velocity_range": [
+        1,
+        54
+      ],
+      "round_robin": 1,
+      "one_shot": true
+    },
+    {
+      "repo": "sfzinstruments/virtuosity_drums",
+      "revision": "9f04cf9a734527edfbb0a4eee1f674e45bbf71bc",
+      "id": "closed-hat-111",
+      "path": "Samples/oh/hh/oh_hh_closed_vl1_rr1.flac",
+      "git_blob": "7b98abd01698cfd114c60fff058e55e7cc6e63fb",
+      "bytes": 79433,
+      "preset": "closed-hat",
+      "root_pitch": 42,
+      "velocity_range": [
+        1,
+        54
+      ],
+      "round_robin": 1,
+      "one_shot": true
+    },
+    {
+      "repo": "sfzinstruments/virtuosity_drums",
+      "revision": "9f04cf9a734527edfbb0a4eee1f674e45bbf71bc",
+      "id": "kick-112",
+      "path": "Samples/kickmic/kick/kickmic_kick_snoff_vl1_rr2.flac",
+      "git_blob": "916f9d4d6ee547f8a10525c9f986db752a73dab8",
+      "bytes": 81124,
+      "preset": "kick",
+      "root_pitch": 36,
+      "velocity_range": [
+        1,
+        54
+      ],
+      "round_robin": 2,
+      "one_shot": true
+    },
+    {
+      "repo": "sfzinstruments/virtuosity_drums",
+      "revision": "9f04cf9a734527edfbb0a4eee1f674e45bbf71bc",
+      "id": "closed-hat-113",
+      "path": "Samples/oh/hh/oh_hh_closed_vl1_rr2.flac",
+      "git_blob": "0cfca98b443cbe3d653bf0e185969b83ee6528fc",
+      "bytes": 60762,
+      "preset": "closed-hat",
+      "root_pitch": 42,
+      "velocity_range": [
+        1,
+        54
+      ],
+      "round_robin": 2,
+      "one_shot": true
+    },
+    {
+      "repo": "sfzinstruments/virtuosity_drums",
+      "revision": "9f04cf9a734527edfbb0a4eee1f674e45bbf71bc",
+      "id": "kick-114",
+      "path": "Samples/kickmic/kick/kickmic_kick_snoff_vl2_rr1.flac",
+      "git_blob": "6fb3ead8cca0ccdfb2d763b46adda34193d2fbd8",
+      "bytes": 90094,
+      "preset": "kick",
+      "root_pitch": 36,
+      "velocity_range": [
+        55,
+        96
+      ],
+      "round_robin": 1,
+      "one_shot": true
+    },
+    {
+      "repo": "sfzinstruments/virtuosity_drums",
+      "revision": "9f04cf9a734527edfbb0a4eee1f674e45bbf71bc",
+      "id": "closed-hat-115",
+      "path": "Samples/oh/hh/oh_hh_closed_vl2_rr1.flac",
+      "git_blob": "0dd2c1a05176140352a6fb18cbc8cac86f94a5e0",
+      "bytes": 73755,
+      "preset": "closed-hat",
+      "root_pitch": 42,
+      "velocity_range": [
+        55,
+        96
+      ],
+      "round_robin": 1,
+      "one_shot": true
+    },
+    {
+      "repo": "sfzinstruments/virtuosity_drums",
+      "revision": "9f04cf9a734527edfbb0a4eee1f674e45bbf71bc",
+      "id": "kick-116",
+      "path": "Samples/kickmic/kick/kickmic_kick_snoff_vl2_rr2.flac",
+      "git_blob": "06f1b877ae74723f23ef671af59af405430742a8",
+      "bytes": 88184,
+      "preset": "kick",
+      "root_pitch": 36,
+      "velocity_range": [
+        55,
+        96
+      ],
+      "round_robin": 2,
+      "one_shot": true
+    },
+    {
+      "repo": "sfzinstruments/virtuosity_drums",
+      "revision": "9f04cf9a734527edfbb0a4eee1f674e45bbf71bc",
+      "id": "closed-hat-117",
+      "path": "Samples/oh/hh/oh_hh_closed_vl2_rr2.flac",
+      "git_blob": "c31f6fcba85968e8174c1668bde67fe17d80fcb5",
+      "bytes": 69306,
+      "preset": "closed-hat",
+      "root_pitch": 42,
+      "velocity_range": [
+        55,
+        96
+      ],
+      "round_robin": 2,
+      "one_shot": true
+    },
+    {
+      "repo": "sfzinstruments/virtuosity_drums",
+      "revision": "9f04cf9a734527edfbb0a4eee1f674e45bbf71bc",
+      "id": "kick-118",
+      "path": "Samples/kickmic/kick/kickmic_kick_snoff_vl4_rr1.flac",
+      "git_blob": "00b3014eb3770d25e5186c90a8ce537789af307a",
+      "bytes": 140891,
+      "preset": "kick",
+      "root_pitch": 36,
+      "velocity_range": [
+        97,
+        127
+      ],
+      "round_robin": 1,
+      "one_shot": true
+    },
+    {
+      "repo": "sfzinstruments/virtuosity_drums",
+      "revision": "9f04cf9a734527edfbb0a4eee1f674e45bbf71bc",
+      "id": "closed-hat-119",
+      "path": "Samples/oh/hh/oh_hh_closed_vl4_rr1.flac",
+      "git_blob": "bc44dee816193be60e66dc631e7db126d29bd748",
+      "bytes": 111711,
+      "preset": "closed-hat",
+      "root_pitch": 42,
+      "velocity_range": [
+        97,
+        127
+      ],
+      "round_robin": 1,
+      "one_shot": true
+    },
+    {
+      "repo": "sfzinstruments/virtuosity_drums",
+      "revision": "9f04cf9a734527edfbb0a4eee1f674e45bbf71bc",
+      "id": "kick-120",
+      "path": "Samples/kickmic/kick/kickmic_kick_snoff_vl4_rr2.flac",
+      "git_blob": "b64bd29a9b06780acfa0adcb24d1547dab523cdb",
+      "bytes": 134265,
+      "preset": "kick",
+      "root_pitch": 36,
+      "velocity_range": [
+        97,
+        127
+      ],
+      "round_robin": 2,
+      "one_shot": true
+    },
+    {
+      "repo": "sfzinstruments/virtuosity_drums",
+      "revision": "9f04cf9a734527edfbb0a4eee1f674e45bbf71bc",
+      "id": "closed-hat-121",
+      "path": "Samples/oh/hh/oh_hh_closed_vl4_rr2.flac",
+      "git_blob": "51f22f67572841dc5b15034a6e6e975598b9e18d",
+      "bytes": 109478,
+      "preset": "closed-hat",
+      "root_pitch": 42,
+      "velocity_range": [
+        97,
+        127
+      ],
+      "round_robin": 2,
+      "one_shot": true
+    },
+    {
+      "repo": "sfzinstruments/virtuosity_drums",
+      "revision": "9f04cf9a734527edfbb0a4eee1f674e45bbf71bc",
+      "id": "snare-122",
+      "path": "Samples/snaremic/snare/snaremic_snare_center_vl5.flac",
+      "git_blob": "5e5db3144d093e0667e0fccf09141c43aa45ec8d",
+      "bytes": 71089,
+      "preset": "snare",
+      "root_pitch": 38,
+      "velocity_range": [
+        1,
+        54
+      ],
+      "round_robin": 1,
+      "one_shot": true,
+      "alternate_selection": "adjacent upstream dynamic takes"
+    },
+    {
+      "repo": "sfzinstruments/virtuosity_drums",
+      "revision": "9f04cf9a734527edfbb0a4eee1f674e45bbf71bc",
+      "id": "snare-123",
+      "path": "Samples/snaremic/snare/snaremic_snare_center_vl6.flac",
+      "git_blob": "c25af44f70af166b02d90ab7f8f57ab3adb85168",
+      "bytes": 68923,
+      "preset": "snare",
+      "root_pitch": 38,
+      "velocity_range": [
+        1,
+        54
+      ],
+      "round_robin": 2,
+      "one_shot": true,
+      "alternate_selection": "adjacent upstream dynamic takes"
+    },
+    {
+      "repo": "sfzinstruments/virtuosity_drums",
+      "revision": "9f04cf9a734527edfbb0a4eee1f674e45bbf71bc",
+      "id": "snare-124",
+      "path": "Samples/snaremic/snare/snaremic_snare_center_vl17.flac",
+      "git_blob": "47602abcab0afda27924228d2b89f088d4b73f96",
+      "bytes": 78521,
+      "preset": "snare",
+      "root_pitch": 38,
+      "velocity_range": [
+        55,
+        96
+      ],
+      "round_robin": 1,
+      "one_shot": true,
+      "alternate_selection": "adjacent upstream dynamic takes"
+    },
+    {
+      "repo": "sfzinstruments/virtuosity_drums",
+      "revision": "9f04cf9a734527edfbb0a4eee1f674e45bbf71bc",
+      "id": "snare-125",
+      "path": "Samples/snaremic/snare/snaremic_snare_center_vl18.flac",
+      "git_blob": "3692c314418dd957d122f85924c58aa170549661",
+      "bytes": 82576,
+      "preset": "snare",
+      "root_pitch": 38,
+      "velocity_range": [
+        55,
+        96
+      ],
+      "round_robin": 2,
+      "one_shot": true,
+      "alternate_selection": "adjacent upstream dynamic takes"
+    },
+    {
+      "repo": "sfzinstruments/virtuosity_drums",
+      "revision": "9f04cf9a734527edfbb0a4eee1f674e45bbf71bc",
+      "id": "snare-126",
+      "path": "Samples/snaremic/snare/snaremic_snare_center_vl31.flac",
+      "git_blob": "745fae014bbecc415b5e0c1689330b7ae80371a9",
+      "bytes": 100793,
+      "preset": "snare",
+      "root_pitch": 38,
+      "velocity_range": [
+        97,
+        127
+      ],
+      "round_robin": 1,
+      "one_shot": true,
+      "alternate_selection": "adjacent upstream dynamic takes"
+    },
+    {
+      "repo": "sfzinstruments/virtuosity_drums",
+      "revision": "9f04cf9a734527edfbb0a4eee1f674e45bbf71bc",
+      "id": "snare-127",
+      "path": "Samples/snaremic/snare/snaremic_snare_center_vl32.flac",
+      "git_blob": "bde871fb40a4e909ef3e604652ded662306c0df2",
+      "bytes": 106059,
+      "preset": "snare",
+      "root_pitch": 38,
+      "velocity_range": [
+        97,
+        127
+      ],
+      "round_robin": 2,
+      "one_shot": true,
+      "alternate_selection": "adjacent upstream dynamic takes"
+    },
+    {
+      "repo": "sfzinstruments/virtuosity_drums",
+      "revision": "9f04cf9a734527edfbb0a4eee1f674e45bbf71bc",
+      "id": "sidestick-128",
+      "path": "Samples/snaremic/snare/snaremic_snare_crossstick_vl5.flac",
+      "git_blob": "878ad747a9fbdda96a9d33f3546e85bf83a05cf0",
+      "bytes": 117749,
+      "preset": "sidestick",
+      "root_pitch": 37,
+      "velocity_range": [
+        1,
+        84
+      ],
+      "round_robin": 1,
+      "one_shot": true
+    },
+    {
+      "repo": "sfzinstruments/virtuosity_drums",
+      "revision": "9f04cf9a734527edfbb0a4eee1f674e45bbf71bc",
+      "id": "sidestick-129",
+      "path": "Samples/snaremic/snare/snaremic_snare_crossstick_vl6.flac",
+      "git_blob": "8376d2e48d3d71673f3696afc4de24a51035be78",
+      "bytes": 105399,
+      "preset": "sidestick",
+      "root_pitch": 37,
+      "velocity_range": [
+        1,
+        84
+      ],
+      "round_robin": 2,
+      "one_shot": true
+    },
+    {
+      "repo": "sfzinstruments/virtuosity_drums",
+      "revision": "9f04cf9a734527edfbb0a4eee1f674e45bbf71bc",
+      "id": "sidestick-130",
+      "path": "Samples/snaremic/snare/snaremic_snare_crossstick_vl15.flac",
+      "git_blob": "7e67ccc3846c6691f6a5c08d58894209367a8222",
+      "bytes": 121359,
+      "preset": "sidestick",
+      "root_pitch": 37,
+      "velocity_range": [
+        85,
+        127
+      ],
+      "round_robin": 1,
+      "one_shot": true
+    },
+    {
+      "repo": "sfzinstruments/virtuosity_drums",
+      "revision": "9f04cf9a734527edfbb0a4eee1f674e45bbf71bc",
+      "id": "sidestick-131",
+      "path": "Samples/snaremic/snare/snaremic_snare_crossstick_vl16.flac",
+      "git_blob": "487cef7a1a81cd1b09716cbbf36516f459171f2f",
+      "bytes": 116223,
+      "preset": "sidestick",
+      "root_pitch": 37,
+      "velocity_range": [
+        85,
+        127
+      ],
+      "round_robin": 2,
+      "one_shot": true
+    },
+    {
+      "repo": "sfzinstruments/virtuosity_drums",
+      "revision": "9f04cf9a734527edfbb0a4eee1f674e45bbf71bc",
+      "id": "open-hat-132",
+      "path": "Samples/oh/hh/oh_hh_open_vl2_rr1.flac",
+      "git_blob": "5bf1aa91c0a148c6f41d492c7c70dfafae77631a",
+      "bytes": 851427,
+      "preset": "open-hat",
+      "root_pitch": 46,
+      "velocity_range": [
+        1,
+        84
+      ],
+      "round_robin": 1,
+      "one_shot": false
+    },
+    {
+      "repo": "sfzinstruments/virtuosity_drums",
+      "revision": "9f04cf9a734527edfbb0a4eee1f674e45bbf71bc",
+      "id": "open-hat-133",
+      "path": "Samples/oh/hh/oh_hh_open_vl2_rr2.flac",
+      "git_blob": "362b3662725f89c1bfed1bd58b79897cc5a75f83",
+      "bytes": 787826,
+      "preset": "open-hat",
+      "root_pitch": 46,
+      "velocity_range": [
+        1,
+        84
+      ],
+      "round_robin": 2,
+      "one_shot": false
+    },
+    {
+      "repo": "sfzinstruments/virtuosity_drums",
+      "revision": "9f04cf9a734527edfbb0a4eee1f674e45bbf71bc",
+      "id": "open-hat-134",
+      "path": "Samples/oh/hh/oh_hh_open_vl4_rr1.flac",
+      "git_blob": "effd72ef941529b3c253e40f3da30543a496c4e2",
+      "bytes": 1350021,
+      "preset": "open-hat",
+      "root_pitch": 46,
+      "velocity_range": [
+        85,
+        127
+      ],
+      "round_robin": 1,
+      "one_shot": false
+    },
+    {
+      "repo": "sfzinstruments/virtuosity_drums",
+      "revision": "9f04cf9a734527edfbb0a4eee1f674e45bbf71bc",
+      "id": "open-hat-135",
+      "path": "Samples/oh/hh/oh_hh_open_vl4_rr2.flac",
+      "git_blob": "7f753025311f0c1f10dd276bbd5149275535f84f",
+      "bytes": 1446299,
+      "preset": "open-hat",
+      "root_pitch": 46,
+      "velocity_range": [
+        85,
+        127
+      ],
+      "round_robin": 2,
+      "one_shot": false
+    },
+    {
+      "repo": "sfzinstruments/virtuosity_drums",
+      "revision": "9f04cf9a734527edfbb0a4eee1f674e45bbf71bc",
+      "id": "shaker-136",
+      "path": "Samples/perc/close/shaker/LShaker_Shake1D_rr1_Close.wav",
+      "git_blob": "c4ad1642941631ddb148820a512ab7bee7a8a832",
+      "bytes": 138788,
+      "preset": "shaker",
+      "root_pitch": 82,
+      "velocity_range": [
+        1,
+        127
+      ],
+      "round_robin": 1,
+      "one_shot": true
+    },
+    {
+      "repo": "sfzinstruments/virtuosity_drums",
+      "revision": "9f04cf9a734527edfbb0a4eee1f674e45bbf71bc",
+      "id": "shaker-137",
+      "path": "Samples/perc/close/shaker/LShaker_Shake1D_rr2_Close.wav",
+      "git_blob": "bb1fe0908485520e4d49574d92eba7ef911e64b2",
+      "bytes": 131786,
+      "preset": "shaker",
+      "root_pitch": 82,
+      "velocity_range": [
+        1,
+        127
+      ],
+      "round_robin": 2,
+      "one_shot": true
+    },
+    {
+      "repo": "sfzinstruments/virtuosity_drums",
+      "revision": "9f04cf9a734527edfbb0a4eee1f674e45bbf71bc",
+      "id": "shaker-138",
+      "path": "Samples/perc/close/shaker/LShaker_Shake1U_rr1_Close.wav",
+      "git_blob": "3e8d545899970fef8c0b6346f9c348b516fa91af",
+      "bytes": 136488,
+      "preset": "shaker",
+      "root_pitch": 82,
+      "velocity_range": [
+        1,
+        127
+      ],
+      "round_robin": 1,
+      "one_shot": true
+    },
+    {
+      "repo": "sfzinstruments/virtuosity_drums",
+      "revision": "9f04cf9a734527edfbb0a4eee1f674e45bbf71bc",
+      "id": "shaker-139",
+      "path": "Samples/perc/close/shaker/LShaker_Shake1U_rr2_Close.wav",
+      "git_blob": "21ab5451664903bec5c6cb3372afb42b24c1a9b2",
+      "bytes": 122638,
+      "preset": "shaker",
+      "root_pitch": 82,
+      "velocity_range": [
+        1,
+        127
+      ],
+      "round_robin": 2,
+      "one_shot": true
+    }
+  ]
+}

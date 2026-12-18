@@ -44,6 +44,8 @@ Infer routine choices and proceed. Ask only for information that materially bloc
 
 ## Choose a working mode
 
+**Start with the included palette when it fits the brief.** Sonetic bundles recorded grand piano, hardware FM keys, archtop guitar, fingered bass, and a velocity-layered acoustic drum/percussion kit. Run `python <skill>/scripts/sample_library.py list` and use `sample_preset` IDs in tracks; no sample search, download, account, or native plugin is required. Read [bundled-samples.md](references/bundled-samples.md) for ranges, recommended roles, licenses, and limitations. Compose a new performance; do not treat the sample library as a finished song.
+
 Prefer the user's DAW, session, instruments, and supplied assets. Inspect installed capabilities before promising native sessions, vocals, stems, or particular plugins. Use connected tools when sufficient; use UI automation through its supported interface. Read [toolchain.md](references/toolchain.md) for DAW handoff and fallback choices.
 
 For installed instrument plugins, read [native-instruments.md](references/native-instruments.md) before committing to that route. Check license/demo limitations and render a short proof of the selected sound first. A plugin that loads, a patch name on screen, and a working note event are separate pieces of evidence; none proves that the final render retained that patch. Verify the actual host's reset and patch-selection behavior before building the full arrangement.

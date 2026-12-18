@@ -12,7 +12,7 @@ def build():
     if not re.fullmatch(r'[0-9A-Za-z.-]+', version):
         raise ValueError('VERSION contains unsupported filename characters')
     files = [ROOT/'SKILL.md', ROOT/'LICENSE', ROOT/'VERSION']
-    for folder in ['agents', 'references', 'scripts']:
+    for folder in ['agents', 'references', 'scripts', 'assets']:
         files += [p for p in (ROOT/folder).rglob('*') if p.is_file()
                   and '__pycache__' not in p.parts and p.suffix not in ['.pyc', '.pyo']]
     for name in ['requirements.txt']:

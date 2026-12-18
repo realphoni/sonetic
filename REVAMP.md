@@ -14,4 +14,6 @@ Implemented in this revision:
 
 The Silk Hour test captured separate TRITON sampled-instrument performances and a technically valid stereo mix. It revealed a reset/patch-retention issue, demo-mode saving limits, and large raw level differences between instruments. It did not provide a perceptual quality comparison because audio input was unavailable. The new guidance records these as observed compatibility and workflow findings rather than general rules about every plugin.
 
-The local engine is a production starting point, not Suno-equivalent technology. No generative service is configured, no acoustic sample library is bundled, and automated tests do not certify musical quality. Further work needs representative listening tests across electronic, acoustic, and vocal briefs with suitable audio backends.
+Version 0.2.0-dev.3 adds a fully offline, recorded starting palette: 140 CC0 samples, losslessly stored as FLAC, with 11 mapped presets. Sources are VCSL, Virtuosity Drums, Karoryfer Shinyguitar, and Black And Blue Basses. Original source revisions, file identities/hashes, licenses, and conversion records are included. Per-pitch alternate-take selection avoids accidental repetition caused by interleaved notes.
+
+The local engine is a production starting point, not Suno-equivalent technology. No generative service is configured, and automated tests do not certify musical quality. Further work needs representative listening tests across electronic, acoustic, and vocal briefs with suitable audio backends.

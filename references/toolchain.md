@@ -2,6 +2,8 @@
 
 For a finished-song request, first choose a source/engine capable of the intended sound. See [audio-production.md](audio-production.md). A connected music engine or a DAW with suitable performances may be a better fit than either local renderer. This choice follows the musical brief, available tools, and existing authorization.
 
+Inspect the [included recorded palette](bundled-samples.md) before searching for outside samples when it suits the brief. The renderer accepts `sample_preset` names and resolves its mapped files locally. The installed skill already contains the recordings, provenance, and license texts. Native instruments and external sources remain useful for requirements this compact palette cannot meet.
+
 ## Existing DAW or session
 
 Use the user's installed DAW and supplied session when appropriate. Keep a versioned copy before destructive edits. Discover supported connector or scripting interfaces; do not fabricate DAW APIs, menu actions, plugin availability, or native formats. With UI control, follow its guidance and inspect actual application state.

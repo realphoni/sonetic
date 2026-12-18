@@ -18,6 +18,7 @@ The engine uses the base [score schema](score-format.md), including fixed tempo,
 | `space` | Scale the role's room/echo sends from 0 to 2; default 1. Bass and kick remain dry. |
 | `release_seconds` | Sample note gate release, .005–5 seconds, default .18. Synth voices have their own shaped releases. |
 | `sample_regions` | Optional local audio regions replacing synthesized note sources for this track. Every event must have a matching region. |
+| `sample_preset` | A ready-mapped recorded instrument from the installed [bundled palette](bundled-samples.md). Use instead of explicit `sample_regions`. Track choices override preset defaults. |
 
 Example sampled track (replace the file with a permitted recording):
 
@@ -40,6 +41,8 @@ Example sampled track (replace the file with a permitted recording):
 ```
 
 Paths resolve relative to the score. Sources must be nonempty mono/stereo audio, at most 120 seconds each, rate 8–192 kHz, readable by SoundFile. The optional region `one_shot: true` preserves natural duration rather than gating to the note. All matching regions alternate deterministically to support different takes. Sample files are never copied into the skill automatically.
+
+Explicit regions may also specify `gain_db` from -80 to +12, default 0, to set source balance without changing the sample file. Alternation is counted per pitch/candidate set, so unrelated events do not force a repeated note to use the same take. The bundled presets resolve directly to installed sample files; they require no copying or searching.
 
 Playback uses linear interpolation and changes duration with pitch; it does not time-stretch, preserve formants, or implement sample loops, pedal, or legato. Use modest pitch ranges and appropriate source notes. Choose a richer DAW/sampler for exposed acoustic realism, large transpositions, sustained loops, or expressive controllers. Listen for aliasing and unnatural envelopes; this engine's existence does not make it the right backend for every brief.
 

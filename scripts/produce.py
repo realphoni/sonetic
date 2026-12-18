@@ -14,6 +14,7 @@ except ImportError as exc:
 
 import music
 import voices
+import sample_library
 
 VOICE_MAP = dict(pluck='lead',pad='pad',bass='bass',sine='reply',triangle='keys',
                  kick='kick',snare='snare',hat='hat')
@@ -56,6 +57,7 @@ def load_sources(score, score_path):
                     raise ValueError(f'{label} must be ascending')
             if not isinstance(region.get('one_shot',False),bool):
                 raise ValueError('one_shot must be boolean')
+            music.number(region.get('gain_db',0),'region gain_db',-80,12)
             if path not in bank:
                 info = sf.info(path)
                 if info.channels not in [1,2] or info.duration<=0 or info.duration>120:
@@ -68,7 +70,7 @@ def load_sources(score, score_path):
                 bank[path] = (data,rate)
             prepared.append(dict(path=path,root_pitch=region['root_pitch'],
                                  pitch_range=pitch_range,velocity_range=velocity_range,
-                                 one_shot=region.get('one_shot',False)))
+                                 one_shot=region.get('one_shot',False),gain_db=region.get('gain_db',0)))
         for event in track['events']:
             if regions and not matching(prepared,event,track):
                 raise ValueError(f'No sample region covers an event in {track["name"]}')
@@ -81,6 +83,14 @@ def matching(regions,event,track):
     v = event.get('vel',96)
     return [r for r in regions if r['pitch_range'][0]<=p<=r['pitch_range'][1]
             and r['velocity_range'][0]<=v<=r['velocity_range'][1]]
+
+
+def choose_region(candidates,pitch,counters):
+    # Alternate per note/layer, so interleaved kick/hat events cannot pin one take.
+    key=(pitch,tuple(str(r['path']) for r in candidates))
+    index=counters.get(key,0)
+    counters[key]=index+1
+    return candidates[index%len(candidates)]
 
 
 def sample_note(data,source_rate,root_pitch,pitch,hold,release,rate,one_shot=False,max_frames=None):
@@ -102,6 +112,7 @@ def sample_note(data,source_rate,root_pitch,pitch,hold,release,rate,one_shot=Fal
 
 
 def render(score,score_path,out,stems=False,peak_db=-1.3):
+    score=sample_library.resolve_presets(score)
     bank,regions = load_sources(score,score_path)
     rate = int(score.get('sample_rate',48000))
     beat = 60/score['bpm']
@@ -121,19 +132,19 @@ def render(score,score_path,out,stems=False,peak_db=-1.3):
             pan = track.get('pan',0)
             angle = (pan+1)*math.pi/4
             coeff = np.array([math.cos(angle),math.sin(angle)],dtype=np.float32)
+            region_counters={}
             for j,event in enumerate(track['events']):
                 p = event.get('pitch',music.DRUMS.get(track['instrument'],60))
                 v = event.get('vel',96)
                 start = round(event['beat']*beat*rate)
                 candidates = matching(regions[i],event,track)
                 if candidates:
-                    # Deterministic alternation of overlapping matching regions.
-                    region = candidates[j%len(candidates)]
+                    region = choose_region(candidates,p,region_counters)
                     source,sr = bank[region['path']]
                     x = sample_note(source,sr,region['root_pitch'],p,event['dur']*beat,
                                     track.get('release_seconds',.18),rate,region['one_shot'],
                                     max_frames=max(0,frames-start))
-                    x *= (v/127)**1.35
+                    x *= (v/127)**1.35 * 10**(region.get('gain_db',0)/20)
                 else:
                     x = voices.synth(voice,p,event['dur'],v)
                 if x.ndim==1:
@@ -158,6 +169,7 @@ def render(score,score_path,out,stems=False,peak_db=-1.3):
             if stems:
                 np.save(Path(folder)/f'{i}.npy',audio)
             manifest.append(dict(name=track['name'],voice=voice,
+                                 sample_preset=track.get('sample_preset'),
                                  source='sample_regions' if regions[i] else 'designed_synthesis',
                                  file=f'stems/part-{i+1:02d}.wav' if stems else None,
                                  tail_at_boundary_peak=end_peak))
